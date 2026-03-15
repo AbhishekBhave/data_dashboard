@@ -92,38 +92,38 @@ Deferred to future release.
 
 ## Traceability
 
-To be filled during roadmap creation. Each v1 requirement maps to exactly one phase.
+Each v1 requirement maps to exactly one phase. Filled during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| ING-01 | — | Pending |
-| ING-02 | — | Pending |
-| ING-03 | — | Pending |
-| ING-04 | — | Pending |
-| ING-05 | — | Pending |
-| EDA-01 | — | Pending |
-| EDA-02 | — | Pending |
-| EDA-03 | — | Pending |
-| EDA-04 | — | Pending |
-| MET-01 | — | Pending |
-| MET-02 | — | Pending |
-| MET-03 | — | Pending |
-| PRO-01 | — | Pending |
-| PRO-02 | — | Pending |
-| FDB-01 | — | Pending |
-| FDB-02 | — | Pending |
-| DSH-01 | — | Pending |
-| DSH-02 | — | Pending |
-| DSH-03 | — | Pending |
-| DSH-04 | — | Pending |
-| DSH-05 | — | Pending |
-| CTL-01 | — | Pending |
+| ING-01 | Phase 1 | Pending |
+| ING-02 | Phase 1 | Pending |
+| ING-03 | Phase 1 | Pending |
+| ING-04 | Phase 1 | Pending |
+| EDA-01 | Phase 2 | Pending |
+| EDA-02 | Phase 2 | Pending |
+| EDA-03 | Phase 2 | Pending |
+| EDA-04 | Phase 2 | Pending |
+| MET-01 | Phase 2 | Pending |
+| MET-02 | Phase 2 | Pending |
+| MET-03 | Phase 2 | Pending |
+| PRO-01 | Phase 3 | Pending |
+| PRO-02 | Phase 3 | Pending |
+| FDB-01 | Phase 3 | Pending |
+| FDB-02 | Phase 3 | Pending |
+| DSH-01 | Phase 4 | Pending |
+| DSH-02 | Phase 4 | Pending |
+| DSH-03 | Phase 4 | Pending |
+| DSH-04 | Phase 4 | Pending |
+| DSH-05 | Phase 4 | Pending |
+| CTL-01 | Phase 4 | Pending |
+| ING-05 | Phase 5 | Pending |
 
 **Coverage:**
 - v1 requirements: 22 total
-- Mapped to phases: 0
-- Unmapped: 22 (to be filled by roadmap)
+- Mapped to phases: 22
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-03-14*  
-*Last updated: 2026-03-14 after initial definition*
+*Last updated: 2026-03-14 after roadmap creation*
